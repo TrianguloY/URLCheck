@@ -23,15 +23,28 @@
         android:supportsRtl="true"
         android:theme="@style/ActivityThemeDark"
         android:usesCleartextTraffic="true">
-        <activity android:name=".activities.AboutActivity" />
-        <activity android:name=".activities.AutomationActivity" />
-        <activity android:name=".activities.ModulesActivity" />
-        <activity android:name=".activities.SettingsActivity" />
-        <activity android:name=".activities.TutorialActivity" />
-        <activity android:name=".activities.JsonEditorActivity" />
+        <activity
+            android:name=".activities.AboutActivity"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name=".activities.AutomationActivity"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name=".activities.ModulesActivity"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name=".activities.SettingsActivity"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name=".activities.TutorialActivity"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name=".activities.JsonEditorActivity"
+            android:configChanges="orientation|screenSize" />
         <activity
             android:name=".dialogs.MainDialog"
             android:clearTaskOnLaunch="true"
+            android:configChanges="orientation|screenSize"
             android:excludeFromRecents="true"
             android:exported="true"
             android:launchMode="singleInstance"
@@ -164,6 +177,7 @@
 
         <activity
             android:name=".activities.MainActivity"
+            android:configChanges="orientation|screenSize"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -196,6 +210,7 @@
 
         <activity
             android:name=".activities.BackupActivity"
+            android:configChanges="orientation|screenSize"
             android:exported="true"
             android:parentActivityName=".activities.SettingsActivity">
             <intent-filter>
