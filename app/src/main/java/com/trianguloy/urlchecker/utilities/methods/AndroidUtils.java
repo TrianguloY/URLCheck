@@ -189,15 +189,20 @@ public interface AndroidUtils {
 
     /** Adds an onLongClickListener that will show a toast with the contentdescription */
     static void longTapForDescription(View view) {
-        view.setOnLongClickListener(v -> {
-            var contentDescription = v.getContentDescription();
-            if (contentDescription == null) {
-                AndroidUtils.assertError("No content description for view " + view);
-            } else {
-                Toast.makeText(v.getContext(), contentDescription, Toast.LENGTH_SHORT).show();
-            }
-            return true;
-        });
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            // for api 26, natively works in long-press and hover
+            view.setTooltipText(view.getContentDescription());
+        } else {
+            view.setOnLongClickListener(v -> {
+                var contentDescription = v.getContentDescription();
+                if (contentDescription == null) {
+                    AndroidUtils.assertError("No content description for view " + view);
+                } else {
+                    Toast.makeText(v.getContext(), contentDescription, Toast.LENGTH_SHORT).show();
+                }
+                return true;
+            });
+        }
     }
 
     /** Sets the text and the visibility of a textview (visible iff there is text) */
