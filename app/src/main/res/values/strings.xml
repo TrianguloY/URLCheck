@@ -310,6 +310,7 @@ Note: if you edit the patterns, new built-in patterns from app updates will not 
     <string name="mVT_tm">VirusTotal™ is a trademark of Google, Inc.</string>
     <string name="mVT_scan">Scan</string>
     <string name="mVT_cancel">Cancel</string>
+    <string name="mVT_checking">Checking…</string>
     <string name="mVT_scanning">Scanning…</string>
     <string name="mVT_goodUrl">None of the %1$d engines detected the URL (as of date %2$s)</string>
     <string name="mVT_warningUrl">Warning, %1$d/%2$d engines detected the URL (as of date %3$s)</string>
