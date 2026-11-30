@@ -48,10 +48,10 @@
     <string name="spin_darkTheme">暗色</string>
     <string name="spin_lightTheme">亮色</string>
     <string name="txt_locale">语言：</string>
-    <string name="btn_tutorialSettings">重看教程</string>
+    <string name="btn_tutorialSettings">重新观看教程</string>
     <!-- tutorial -->
     <string name="tutorial">教程</string>
-    <string name="txt_tutorial1">感谢下载本应用！\n\n这是教程，如果您想跳过它，可以点击下方的按钮。您可随时从设置菜单重看此教程。</string>
+    <string name="txt_tutorial1">感谢下载本应用！\n\n这是教程，如果您想跳过它，可以点击下方的按钮。您可随时从设置菜单重新观看此教程。</string>
     <string name="txt_tutorial2">本应用在点击或分享链接时提供中间步骤。链接发送到本应用后，您可通过各种模块处理链接。之后，您可以选择应用程序打开链接、分享链接，或将其复制到剪贴板中。</string>
     <string name="txt_tutorial3">将 URLCheck 设置为默认网络浏览器，以便在打开链接时拦截它们。 \n（如果使用“分享”功能传递 URL，则不需要。）</string>
     <string name="txt_tutorial4">模块是本应用与链接进行交互的方式。 \n每个模块都有特定的功能，通常用于展示链接的信息，或提供修改链接的方式。\n使用模块前可阅读介绍，并按需配置它们。\n \n重要提示：默认情况下，所有操作均需手动执行。除非您明确许可，否则本应用不会进行任何修改，也不会连接至互联网；不过，如有需要，部分操作也可设置为自动执行。\n \n可在主界面查看模块列表，或点击下方的按钮进入。</string>
@@ -224,7 +224,7 @@
     <string name="mHosts_built">数据库已构建：共 %d 个主机</string>
     <string name="mUnshort_name">短链接解析器</string>
     <string name="mUnshort_unshort">解析短链接</string>
-    <string name="mUnshort_desc">此模块会将链接发送到 %s，由该服务在其服务器上进行检查，并保存重定向结果，以供后续请求使用。请避免解析包含私人或敏感数据的链接。\n免费 API 对新检查请求的频率限制为每小时 10 次。模块的响应会显示当前待处理的请求数量。\n如提供有效的 Token，模块将改用经过身份验证的端点；该端点可能更加稳定，并且限制或速率可能有所不同。</string>
+    <string name="mUnshort_desc">此模块会将链接发送到 %s ，由该服务在其服务器上进行检查，并保存重定向结果，以供后续请求使用。请避免解析包含私人或敏感数据的链接。\n免费 API 对新检查请求的频率限制为每小时 10 次。模块的响应会显示当前待处理的请求数量。\n如提供有效的 Token，模块将改用经过身份验证的端点；该端点可能更加稳定，并且限制或速率可能有所不同。</string>
     <string name="mUnshort_checking">检查中…</string>
     <string name="mUnshort_error">服务器错误：%s</string>
     <string name="mUnshort_internal">内部错误 (%s)</string>
