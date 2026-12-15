@@ -5,13 +5,43 @@
     <uses-permission android:name="android.permission.INTERNET" />
 
     <!--
-    As of API 30+ package discovery is restricted, and you can't even open an url: https://developer.android.com/training/basics/intents/package-visibility#intent-signature
-    A queries tag with description of what intents you use is required, but if you don't want to be bothered this is a simple alternative.
-    This is valid queries tag that will return all packages with at least one intent. Some internal device packages won't be returned, but probably you didn't want them anyway. All the functionality from pre29 should be restored.
+    As of API 30+ (Android 11+), package visibility is restricted and `<action android:name="*" />`
+    is matched literally rather than as a wildcard on Android 13+/One UI, causing browsers to
+    disappear from queryIntentActivities ("No apps"). Declare explicit intent queries instead.
+    https://developer.android.com/training/package-visibility/declaring
     -->
     <queries>
         <intent>
-            <action android:name="*" />
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data android:scheme="http" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data android:scheme="https" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="http" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_BROWSER" />
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND" />
+            <data android:mimeType="text/plain" />
         </intent>
     </queries>
 
