@@ -329,4 +329,5 @@
     <string name="visual_editor">視覺化編輯器</string>
     <string name="mRedir_add">新增規則</string>
     <string name="mRedir_auto">自動</string>
+    <string name="mOpen_withDesc">選擇其他應用程式</string>
 </resources>
