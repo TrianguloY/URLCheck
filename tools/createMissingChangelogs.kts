@@ -7,7 +7,7 @@ import java.io.File
 
 val DEFAULT_LOCALE = "en-US"
 
-val fastlane = File("fastlane/metadata/android")
+val fastlane = File("../fastlane/metadata/android")
 
 val versionCode = File(fastlane, "$DEFAULT_LOCALE/changelogs").listFiles()!!.map { it.nameWithoutExtension }.maxBy { it.toInt() }
 
