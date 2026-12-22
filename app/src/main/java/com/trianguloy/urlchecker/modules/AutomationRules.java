@@ -84,6 +84,33 @@ public class AutomationRules extends JsonCatalog {
                 ;
     }
 
+    /**
+     * Adds or replaces one automation in the current catalog.
+     *
+     * @return false when the input does not contain exactly one object rule or when it
+     * could not be saved
+     */
+    public boolean importRule(JSONObject rule) {
+        if (rule.length() != 1) return false;
+
+        var key = rule.keys().next();
+        if (key.isEmpty() || !(rule.opt(key) instanceof JSONObject)) return false;
+
+        var catalog = getCatalog();
+        try {
+            catalog.put(key, rule.optJSONObject(key));
+        } catch (JSONException ignored) {
+            return false;
+        }
+        return save(catalog);
+    }
+
+    /** Returns whether importing this rule would replace an existing automation. */
+    public boolean containsRule(JSONObject rule) {
+        if (rule.length() != 1) return false;
+        return getCatalog().has(rule.keys().next());
+    }
+
     /** Returns the automations that matched a specific [urlData] */
     public List<MatchedAutomation> check(UrlData urlData, Activity cntx) {
         var matches = new ArrayList<MatchedAutomation>();
