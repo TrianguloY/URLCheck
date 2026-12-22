@@ -1,0 +1,10 @@
+V 2.11
+- Ny modul: redigera flaggor
+- Ny modul: URI-delar (ersätter frågeparametersborttagaren)
+- Ny inställning: fältet excludeRegex i mönsterkontrollmodulen
+- Ändring: moduler döljs nu när de inte används
+- Rättning: öppnade appar visades inte bland de senaste apparna
+- Rättning: vanliga genvägar var inte tillgängliga
+- Rättning: tangentbordet skymde dialogrutan
+- Rättning: statusmodulen fungerade inte korrekt
+- Översättningar: nya och uppdaterade från symbuzzer och andra på Weblate

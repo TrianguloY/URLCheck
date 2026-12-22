@@ -1,0 +1,4 @@
+V 2.4
+- Lade till fransk översättning. Tack till Ilithy!
+- Lade till ukrainsk översättning. Tack till Idris!
+- Automatiskt mörkt eller ljust tema

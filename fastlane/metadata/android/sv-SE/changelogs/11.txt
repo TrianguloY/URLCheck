@@ -1,0 +1,6 @@
+V 2.3
+- Tillåt omordning av moduler
+- Modulen för rensning av webbadresser kan ställas in för automatisk tillämpning
+- Modulen för borttagning av frågeparametrar kan ta bort enskilda parametrar
+- Lade till europeisk portugisisk översättning. Tack till Tiago Carmo!
+- Några justeringar och rättningar

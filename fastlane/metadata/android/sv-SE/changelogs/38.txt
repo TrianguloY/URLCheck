@@ -1,0 +1,6 @@
+V 3.1
+- Ny modul: webhook. Tack till anoop-b!
+- Nya automatiseringar: rensa och stäng
+- Förbättra: tillåt flera reguljära uttryck i automatiseringar
+- Förbättra: justerade utseendet på historikmodulen
+- Rättning: inaktivera automatiska uppdateringar efter användning av inmatningsmodulen

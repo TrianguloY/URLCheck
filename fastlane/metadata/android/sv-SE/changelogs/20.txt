@@ -1,0 +1,8 @@
+V 2.9
+- Ny modul: värdetiketter
+- Dölj modultitlar (kan växlas)
+- Ny inställningsvy
+    - Ange som standardwebbläsare
+    - Byt tema
+    - Byt språk och region
+- Justerade och städade upp utseende och kod

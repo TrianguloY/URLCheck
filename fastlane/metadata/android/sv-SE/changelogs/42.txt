@@ -1,0 +1,4 @@
+V 3.3.1
+- Nytt: tillåt flera referenter i automatiseringar
+- Rättning: endast den första automatiseringen fungerade
+- Rättning: punkter i exempelmönster saknade escape-tecken

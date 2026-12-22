@@ -1,0 +1,4 @@
+V 2.1
+- Rättade och förbättrade ClearUrl-modulen
+- Förbättrade vissa texter och meddelanden
+- Justerade utseendet för att bli mer kompakt

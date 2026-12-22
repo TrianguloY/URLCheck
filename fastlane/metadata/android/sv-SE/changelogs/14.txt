@@ -1,0 +1,5 @@
+V 2.5
+- Avancerad JSON-redigerare för ClearURLs och mönster
+- ClearURLs-databasen kan nu uppdateras
+- Lade till spansk översättning
+- Förbättringar av utseende och texter

@@ -1,0 +1,23 @@
+Den här appen fungerar som ett mellansteg när du öppnar webbadresser. Ett fönster med information om webbadressen visas, där du också kan ändra den.
+Det är särskilt användbart när du behöver öppna en extern länk från ett e-postmeddelande, en app för sociala nätverk eller någon annan app.
+
+URLCheck utvecklas av TrianguloY och var ursprungligen avsedd för personligt bruk. Den har öppen källkod (under licensen CC BY 4.0), är gratis, saknar annonser och spårare, tar liten plats och använder så få behörigheter som möjligt. Endast internetbehörighet behövs för modulernas kontroller, som bara utförs på användarens begäran. Källkoden finns också på GitHub om du vill föreslå ändringar, göra egna ändringar eller föreslå en ny översättning: https://github.com/TrianguloY/URLCheck
+
+Appen är uppbyggd av moduler som du kan aktivera, inaktivera och ordna om individuellt. De omfattar följande.
+
+* Inmatningstext: Visar den aktuella webbadressen, som kan redigeras manuellt. Kan inte inaktiveras.
+* Historik: Visa och återställ ändringar från andra moduler, inklusive användarens egna ändringar (vanlig ångra/gör om-funktion).
+* Logg: Loggar alla kontrollerade webbadresser. Du kan visa, redigera, kopiera och rensa loggen ...
+* Statuskod: När du trycker på knappen hämtas webbadressen via nätverket och statuskoden visas (OK, serverfel, hittades inte ...). Om den innebär en omdirigering kan du trycka på meddelandet för att kontrollera den nya webbadressen. Webbadressen hämtas utan att innehållet körs, så omdirigeringar som bygger på JavaScript upptäcks inte.
+* URL-skanner: Låter dig skanna webbadressen med VirusTotal och kontrollera rapporten. En kostnadsfri personlig API-nyckel från VirusTotal krävs. VirusTotal™ är ett varumärke som tillhör Google, Inc.
+* URL-rensare: Använder ClearURLs-katalogen för att ta bort hänvisningsparametrar och andra onödiga parametrar från webbadressen. Stöder även vanliga omdirigeringar utan nätverksanslutning. Den inbyggda katalogen kommer från https://docs.clearurls.xyz/latest/specs/rules/
+* Länkuppackare: Använder https://unshorten.me/ för att packa upp förkortade webbadresser via en extern tjänst.
+* Borttagning av frågeparametrar: Visar de avkodade enskilda frågeparametrarna i webbadressen, så att du kan ta bort eller kontrollera dem.
+* Mönstermodul: Kontrollerar webbadressen mot reguljära uttryck som varnar, ger förslag eller gör ersättningar. Du kan ändra eller skapa egna mönster och även använda mönster som andra användare har skapat.
+De inbyggda mönstren omfattar följande:
+    - Varning för tecken utanför ASCII, till exempel grekiska bokstäver. Sådana tecken kan användas vid nätfiske: googĺe.com jämfört med google.com
+    - Föreslå att 'http' ersätts med 'https'
+    - Föreslå att Youtube, Reddit eller Twitter ersätts med integritetsvänliga alternativ [inaktiverat som standard]
+* Värddatorkontroll: Märker värddatorer utifrån en manuell lista eller en extern fil med en värddatorlista. Den kan varna för farliga eller särskilda webbplatser. Standardinställningen anger StevenBlacks värddatorlista (reklamprogram/skadlig kod, falska nyheter, hasardspel och vuxeninnehåll) från https://github.com/StevenBlack/hosts
+* Felsökningsmodul: Visar intent-URI:n och vid behov information om tjänsten ctabs (anpassade flikar). Avsedd för utvecklare.
+* Öppningsmodul: Innehåller knappar för att öppna och dela. Om en länk kan öppnas med flera appar visas en pil så att du kan välja. Kan inte inaktiveras.

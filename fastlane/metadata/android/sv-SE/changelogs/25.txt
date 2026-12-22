@@ -1,0 +1,11 @@
+V 2.12
+- Nytt: öppna Firefox i privat läge
+- Nytt: förbättrade knappar för delning och kopiering
+- Nytt: koda och avkoda mönsterparametrar
+- Förbättring: visa referenten i felsökningsmodulen
+- Förbättring: behåll grupper öppna i URI-delar
+- Förbättring: tryck länge på URI-delar för att kopiera till Urklipp
+- Rättning: null i valfria grupper på Android <=10
+- Rättning: extrahera länkar från delad text
+- Rättning: äldre genvägar bör fungera nu
+- Rättning: mindre krasch i länkuppackningsmodulen

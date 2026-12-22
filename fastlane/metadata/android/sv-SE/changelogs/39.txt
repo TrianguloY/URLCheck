@@ -1,0 +1,4 @@
+V 3.2
+- Förbättra: utökad JSON-redigerare (tvåa i omröstningen)
+- Nytt: standardmönster för versaler i domännamn (tack Bakr-Ali!)
+- Rättning: ”avvisade” webbadresser döljer den öppnade appen
