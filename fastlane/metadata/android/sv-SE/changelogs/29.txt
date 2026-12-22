@@ -1,0 +1,4 @@
+V 2.13.1
+- Nytt: anpassad logik för att dölja avvisade webbadresser. Dölj referent är nu inaktiverat som standard.
+- Rättning: tredje försöket att åtgärda felet där ”öppna/dela” inte gör något.
+- Rättning: statusmodulen avkodar inte längre omdirigeringsadressen.

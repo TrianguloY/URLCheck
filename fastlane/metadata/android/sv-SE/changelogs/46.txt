@@ -1,0 +1,5 @@
+V 3.4.1
+- Förbättra: uppdaterade översättningar
+- Rättning: rapportera fel i stället för att ta bort extra JSON-element i redigeraren
+- Rättning: undvik vissa fel vid användning av HTTP-tjänster
+- Internt: flera uppdateringar och mindre ändringar

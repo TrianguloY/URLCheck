@@ -1,0 +1,2 @@
+V 2.2
+- Ny modul för att ta bort frågeparametrar från webbadressen. Tack till PabloOQ för idén och den ursprungliga implementationen!

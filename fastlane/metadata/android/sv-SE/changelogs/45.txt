@@ -1,0 +1,10 @@
+V 3.4
+- Förbättrat: VirusTotal använder API v3 och visar fler detaljer (trea i omröstningen)
+- Förbättrat: ange komponent eller paket vid automatisk öppning
+- Förbättrat: listor i ”regex” och ”excludeRegex”
+- Förbättrat: $REFERRER$ i webhookens innehåll
+- Förbättrat: avsluta URL-redigering med Retur
+- Nytt: excludeRegex i automatiseringar
+- Nytt: exempel på Toast-automatisering
+- Rättat: värddatorn visas i fetstil även för rena värdadresser
+- Rättat: klickbara länkar i JSON-redigeraren

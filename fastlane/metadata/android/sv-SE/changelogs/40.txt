@@ -1,0 +1,10 @@
+V 3.3
+- Nytt: ställ in dialogbredden
+- Nytt: automatiseringarna ”referrer” och ”stop”
+- Nytt: öppna och ersätt text med långt klick
+- Nytt: hantera vanliga URL-intent (tack ArtikusHG!)
+- Nytt: exempelmönster för song.link (tack shalva-an!)
+- Förbättrat: flera åtgärder per automatisering
+- Förbättrat: ”regex” är valfritt
+- Rättat: anpassade flikar i vissa appar
+- Borttaget: ”clear” fungerade inte

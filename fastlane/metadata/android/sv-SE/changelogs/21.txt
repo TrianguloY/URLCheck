@@ -1,0 +1,3 @@
+V 2.9.1
+- Ny italiensk översättning. Tack till dperruso!
+- Rättade några ovanliga fel när länkar öppnas

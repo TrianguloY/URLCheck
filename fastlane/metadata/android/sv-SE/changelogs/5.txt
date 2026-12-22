@@ -1,0 +1,7 @@
+V 1.1
+- Ny modul ”Clear Url”: använder Clear Url-ordlistan för att ta bort referensparametrar och andra onödiga parametrar från webbadresser.
+- Ny modul ”History”: återställ ändringar från valfri modul.
+- Ersatte modulen ”Redirect” med ”Status”: hämtar sidans statuskod och tillåter fortfarande omdirigering.
+- Förbättrade modulen ”Pattern”: tryck på ”Fix” för att konvertera http till https
+- Ny modul ”Debug”: för utvecklare (visar intent-URI och ctabs-meddelanden)
+- Städade upp gränssnittet.
