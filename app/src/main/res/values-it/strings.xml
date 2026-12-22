@@ -341,7 +341,6 @@ Per disabilitare il logging, ti basta disabilitare il modulo."</string>
     <string name="spin_dynamicWidth">Dinamico</string>
     <string name="json_save">Ci sono modifiche non salvate, vuoi salvarle o scartarle?</string>
     <string name="format">Formato</string>
-    <string name="dismiss">Ignora</string>
     <string name="json_discard_close">Annulla e chiudi</string>
     <string name="json_format_error">Il contenuto non è un JSON valido, non può essere analizzato.</string>
     <string name="json_discard">Attenzione, questo sostituirà il contenuto dell’editor con il JSON salvato. Tutte le modifiche apportate andranno perse. Vuoi continuare?</string>

@@ -44,7 +44,6 @@
     <string name="hidden">Sakriven</string>
     <string name="share">Podeli</string>
     <string name="back">Nazad</string>
-    <string name="dismiss">Odbaci</string>
     <string name="noLinks">Nisu otkrivene veze</string>
     <string name="small">Mala</string>
     <string name="normal">Normalna</string>
@@ -313,7 +312,6 @@
     <string name="mUnshort_to">Poništava skraćivanje na %s</string>
     <string name="auto_drawer">Otvoriće fioku. Ekvivalentno pritiskanju dugmeta fioke ako je sklopljeno.</string>
     <string name="mWebhook_send">Pošalji na Webhook</string>
-    <string name="mWebhook_auto_send">Pošalji na webhook</string>
     <string name="mWebhook_missing_config">Nedostaje URL ili telo web-huka</string>
     <string name="mWebhook_sending">Slanje na webhook…</string>
     <string name="mWebhook_success">Uspešno poslato na webhook</string>

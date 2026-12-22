@@ -390,7 +390,6 @@ Este es el tutorial, si quieres saltarlo puedes hacerlo con el botón de debajo.
     <string name="mPttrn_wrongSchemaHttp">Mayúsculas no válidas en el http.</string>
     <string name="mChg_name">Registro de cambios</string>
     <string name="mChg_desc">Avisará cuando se actualice la aplicación.</string>
-    <string name="dismiss">Descartar</string>
     <string name="mChg_updated">La aplicación se ha actualizado.</string>
     <string name="mChg_current">Versión actual: %s</string>
     <string name="mChg_view">Ver los cambios</string>
@@ -426,7 +425,6 @@ Este es el tutorial, si quieres saltarlo puedes hacerlo con el botón de debajo.
     <string name="auto_rule_toast">Ejemplo \'toast\'</string>
     <string name="auto_clear">Limpiará la URL. Equivale a presionar el botón \"Borrar\". Tenga en cuenta que el módulo en sí contiene una configuración automática que también borrará todas las URL de manera más eficiente y debería ser la preferida.</string>
     <string name="mWebhook_name">Webhook</string>
-    <string name="mWebhook_auto_send">Enviar a webhook</string>
     <string name="auto_close">Cerrará la aplicación sin hacer nada más.</string>
     <string name="mWebhook_url_hint">Url del webhook</string>
     <string name="mWebhook_body_hint">Cuerpo webhook</string>
@@ -463,7 +461,6 @@ Este es el tutorial, si quieres saltarlo puedes hacerlo con el botón de debajo.
     <string name="mRedir_add">Añadir regla</string>
     <string name="mRedir_from">Del servidor</string>
     <string name="mRedir_to">Al servidor</string>
-    <string name="mRedir_auto">Automático</string>
     <string name="mDrawer_toggleDesc">Mostrar/ocultar los módulos del cajón</string>
     <string name="mRedir_json">Configuración json de redirecciones. Formato: Lista de objetos donde la clave es la etiqueta de la regla y el valor tiene las siguientes propiedades:\n- \'from\': string: dominio completo para comprobar, no regex (si se deja vacío la regla se ignorará)\n- \'to\': string: dominio completo por el que se reemplazará (si se deja vacío la regla se ignorará)\n- \'auto\': boolean: si \'true\' será aplicado automáticamente (falso por defecto)</string>
 </resources>

@@ -259,7 +259,6 @@
     <string name="mChg_name">Seznam změn</string>
     <string name="mChg_desc">Upozorní, kdy by byla aplikace aktualizována.</string>
     <string name="mChg_current">Aktuální verze: %s</string>
-    <string name="dismiss">Zavřít</string>
     <string name="mChg_updated">Tato aplikace byla aktualizována.</string>
     <string name="mChg_view">Zobrazit změny</string>
 </resources>

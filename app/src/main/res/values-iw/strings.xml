@@ -204,7 +204,6 @@
     <string name="deviceDefault">ברירת מחדל של המכשיר</string>
     <string name="next">הבא</string>
     <string name="back">קודם</string>
-    <string name="dismiss">שחרר</string>
     <string name="noLinks">לא אותרו לינקים</string>
     <string name="small">קטן</string>
     <string name="normal">רגיל</string>
@@ -328,7 +327,6 @@
     <string name="mWebhook_url_hint">כתובת וובהוק</string>
     <string name="mWebhook_body_hint">גוף וובהוק</string>
     <string name="mWebhook_send">שלח ל-Webhook</string>
-    <string name="mWebhook_auto_send">שלח ל-Webhook</string>
     <string name="mWebhook_missing_config">כתובת URL או גוף של webhook חסרים</string>
     <string name="mWebhook_sending">שולח ל-webhook…</string>
     <string name="mWebhook_success">נשלח בהצלחה ל-webhook</string>

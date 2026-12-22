@@ -11,7 +11,6 @@
     <string name="mChg_updated">Appen har uppdaterats.</string>
     <string name="mHosts_build">Bygg</string>
     <string name="mWebhook_sending">Skickar till webhook…</string>
-    <string name="mWebhook_auto_send">Skicka till webhook</string>
     <string name="mWebhook_url_hint">Webhookens webbadress</string>
     <string name="mHosts_buildProgress">Bygger katalogen</string>
     <string name="mHist_name">Historik</string>
@@ -146,7 +145,6 @@
     <string name="hidden">Dolt</string>
     <string name="canceled">Avbrutet</string>
     <string name="deviceDefault">Enhetens standard</string>
-    <string name="dismiss">Stäng</string>
     <string name="noLinks">Inga länkar hittades</string>
     <string name="small">Liten</string>
     <string name="normal">Normal</string>
@@ -334,7 +332,6 @@
     <string name="mRedir_add">Lägg till regel</string>
     <string name="mRedir_from">Från värddator</string>
     <string name="mRedir_to">Till värddator</string>
-    <string name="mRedir_auto">Automatiskt</string>
     <string name="mOpen_withDesc">Välj en annan app</string>
     <string name="mHist_first">Första webbadressen</string>
     <string name="mHist_back">Föregående webbadress</string>

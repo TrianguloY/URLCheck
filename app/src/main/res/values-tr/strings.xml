@@ -306,7 +306,6 @@ Katalog, güncelleyici iletişim kutusundan otomatik veya manuel olarak güncell
     <string name="mLog_unlimited">Sınırsız</string>
     <string name="mDrawer_name">Çekmece</string>
     <string name="mDrawer_desc">Bunun altındaki tüm modüller bir çekmecede gizlenecektir. Modüller çalışmaya devam edecek, ancak siz çekmeceyi açana kadar gizli kalacaktır. Dağınıklığı önlemek için nadiren kullandığınız modülleri buraya yerleştirebilirsiniz.</string>
-    <string name="dismiss">Reddet</string>
     <string name="mChg_updated">Uygulama güncellendi.</string>
     <string name="mPttrn_wrongSchemaHttp">Http şemasında geçersiz büyük/küçük harf kullanımı.</string>
     <string name="mChg_name">Değişiklik Geçmişi</string>
@@ -347,7 +346,6 @@ Katalog, güncelleyici iletişim kutusundan otomatik veya manuel olarak güncell
     <string name="mWebhook_url_hint">Webhook URL\'si</string>
     <string name="mWebhook_body_hint">Webhook içeriği</string>
     <string name="mWebhook_send">Webhook\'a gönder</string>
-    <string name="mWebhook_auto_send">Web Kancası\'na gönder</string>
     <string name="mWebhook_missing_config">Eksik Webhook url\'si veya içeriği</string>
     <string name="mWebhook_sending">Webhook\'a gönderiliyor…</string>
     <string name="mWebhook_error">Webhook\'a gönderme işlemi başarısız oldu</string>

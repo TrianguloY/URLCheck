@@ -252,7 +252,6 @@
     <string name="mChg_name">更新日志</string>
     <string name="mChg_desc">应用更新时会进行通知。</string>
     <string name="mLog_unlimited">无限制</string>
-    <string name="dismiss">忽略</string>
     <string name="mDrawer_name">抽屉</string>
     <string name="mChg_updated">应用已更新。</string>
     <string name="mChg_current">当前版本：%s</string>
@@ -302,7 +301,6 @@
     <string name="auto_error_toast">自动化失败时显示提示</string>
     <string name="mUnshort_to">解析后的目标地址为 %s</string>
     <string name="mWebhook_url_hint">Webhook 地址</string>
-    <string name="mWebhook_auto_send">发送到 Webhook</string>
     <string name="json_info">显示提示</string>
     <string name="json_discard_close">丢弃并关闭</string>
     <string name="json_ignore">内容不是有效的 JSON。是否丢弃这些内容并关闭编辑器？</string>
@@ -375,7 +373,6 @@
     <string name="mRedir_desc">模式检查器模块的简化版，基础实现与想法由 coderj001 贡献。\n替换链接的主机名以实现重定向。</string>
     <string name="mRedir_apply">重定向</string>
     <string name="mRedir_add">添加规则</string>
-    <string name="mRedir_auto">自动</string>
     <string name="mRedir_from">来源主机名</string>
     <string name="mRedir_to">目标主机名</string>
     <string name="mRedir_json">重定向 json 配置。格式：对象列表，其中键为规则标签，值包含以下属性：\n- \'from\'：字符串，匹配完整域名，不支持正则表达式（若为空，则该规则将被忽略）\n- \'to\'：字符串，用于替换的完整域名（若为空，则该规则将被忽略）\n- \'auto\'：布尔值，若为 true，则自动应用该规则（默认为 false）</string>

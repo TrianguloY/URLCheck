@@ -4,7 +4,6 @@
     <string name="desc_down">Вниз</string>
     <string name="txt_info">Это приложение выступает в качестве посредника при открытии URL-ссылок. Диалоговое окно с некоторой информацией о ссылке отображается, если открывается этим приложением. Нажмите на кнопку ниже, чтобы проверить и настроить все доступные модули.</string>
     <string name="desc_decorations">Показать/скрыть заголовок</string>
-    <string name="dismiss">Отклонить</string>
     <string name="invalid">Неверный</string>
     <string name="close">Закрыть</string>
     <string name="toast_cantEnable">Не могу включить модуль: %s</string>
@@ -316,7 +315,6 @@
     <string name="mWebhook_test">Тест вебхука</string>
     <string name="mWebhook_success">Успешно отправлено на вебхук</string>
     <string name="mWebhook_error">Не удалось отправить на вебхук</string>
-    <string name="mWebhook_auto_send">Отправить на вебхук</string>
     <string name="mWebhook_missing_config">Отсутствует URL вебхука или тело</string>
     <string name="auto_rule_toast">Пример всплывающего уведомления</string>
     <string name="auto_toast">Отобразить всплывающее уведомление с фиксированным текстом. Текст должен передаваться аргументом \'args\' с именем \'text\'.</string>

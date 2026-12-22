@@ -90,7 +90,7 @@ class WebhookDialog extends AModuleDialog {
     static final List<AutomationRules.Automation<WebhookDialog>> AUTOMATIONS = List.of(
             new AutomationRules.Automation<>(
                     "webhook",
-                    R.string.mWebhook_auto_send,
+                    R.string.mWebhook_send,
                     WebhookDialog::sendToWebhook
             )
     );

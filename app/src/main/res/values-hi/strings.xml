@@ -22,7 +22,6 @@
     <string name="menu_toggleDecorations">सभी शीर्षक टॉगल करें</string>
     <string name="link_source">स्रोत कोड</string>
     <string name="txt_openLinks">इस ऐप पर लिंक खोलें: पिछले कुछ वर्षों में एंड्रॉइड ने इसे कॉन्फ़िगर करने का तरीका बदल दिया है, और संस्करणों के बीच अंतर किया है। अपने डिवाइस के लिए सभी उपलब्ध सेटिंग्स नीचे खोजें, यदि इस ऐप पर लिंक नहीं खुल रहे हैं तो उन सभी को आज़माएं।</string>
-    <string name="dismiss">ख़ारिज करें</string>
     <string name="invalid">अमान्य</string>
     <string name="close">बंद</string>
     <string name="save">सहेजें</string>

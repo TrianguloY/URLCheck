@@ -253,7 +253,6 @@
     <string name="mLog_limit">Maximale Länge des gespeicherten Logs. Empfohlen: 100. Leer für unbegrenzt</string>
     <string name="mChg_name">Änderungen</string>
     <string name="mChg_desc">Nach Updates der App benachrichtigen.</string>
-    <string name="dismiss">Schließen</string>
     <string name="mChg_updated">Die App wurde aktualisiert.</string>
     <string name="mPttrn_wrongSchemaHttp">Ungültige Großschreibung des http-Schemas.</string>
     <string name="mChg_current">Aktuelle Version: %s</string>
@@ -335,7 +334,6 @@
     <string name="mWebhook_desc">Dieses Modul sendet URLs an den eingestellten Webhook-Endpunkt. Es wird ein Timestamp mitgesendet und Sie können die URLs auf Ihrem Server verarbeiten.\nDanke an anoop-b für die Idee und Basisimplementierung!\n\nKonfigurieren Sie die Webhook URL und Body um URLs zu senden.\nIm Body können Sie die Platzhalter $URL$, $TIMESTAMP$ und $REFERRER$ verwenden.</string>
     <string name="mWebhook_url_hint">Webhook URL</string>
     <string name="mWebhook_body_hint">Webhook body</string>
-    <string name="mWebhook_auto_send">An Webhook senden</string>
     <string name="mWebhook_missing_config">Webhook URL oder Body fehlt</string>
     <string name="mWebhook_sending">An Webhook senden…</string>
     <string name="mWebhook_templates">Vorlagen</string>

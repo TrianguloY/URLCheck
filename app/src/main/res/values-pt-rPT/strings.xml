@@ -298,7 +298,6 @@ Para desabilitar o log, basta desabilitar o módulo."</string>
     <string name="btn_tutorialSkip">Pular tutorial</string>
     <string name="btn_tutorialEnd">Terminar tutorial</string>
     <string name="back">Voltar</string>
-    <string name="dismiss">Descartar</string>
     <string name="shortcut_checkClipboard">Verificar ligação da área de transferência</string>
     <string name="mStatus_autoRedirect">Substituir as URLs de redirecionamento automaticamente</string>
     <string name="mParts_empty">(vazio)</string>
@@ -400,7 +399,6 @@ Para desabilitar o log, basta desabilitar o módulo."</string>
     <string name="mWebhook_url_hint">URL do webhook</string>
     <string name="mWebhook_body_hint">Conteúdo do webhook</string>
     <string name="mWebhook_send">Enviar ao webhook</string>
-    <string name="mWebhook_auto_send">Enviar ao webhook</string>
     <string name="mWebhook_missing_config">Falta o URL ou o conteúdo do webhook</string>
     <string name="mWebhook_sending">A enviar ao webhook…</string>
     <string name="mWebhook_success">Enviado com êxito ao webhook</string>

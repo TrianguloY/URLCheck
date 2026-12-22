@@ -152,7 +152,6 @@ Hope you find the app useful! And don't hesitate to suggest features, report bug
     <string name="deviceDefault">Device default</string>
     <string name="next">Next</string>
     <string name="back">Back</string>
-    <string name="dismiss">Dismiss</string>
     <string name="noLinks">No links detected</string>
     <string name="small">Small</string>
     <string name="normal">Normal</string>
@@ -472,7 +471,6 @@ This is an advanced version of the 'Queries Remover' module."</string>
     <string name="mWebhook_url_hint">Webhook URL</string>
     <string name="mWebhook_body_hint">Webhook body</string>
     <string name="mWebhook_send">Send to Webhook</string>
-    <string name="mWebhook_auto_send">Send to webhook</string>
     <string name="mWebhook_missing_config">Missing webhook url or body</string>
     <string name="mWebhook_sending">Sending to webhook…</string>
     <string name="mWebhook_success">Successfully sent to webhook</string>
@@ -492,7 +490,6 @@ This is an advanced version of the 'Queries Remover' module."</string>
     <string name="mRedir_add">Add rule</string>
     <string name="mRedir_from">From host</string>
     <string name="mRedir_to">To host</string>
-    <string name="mRedir_auto">Auto</string>
     <!-- -->
     <string name="mDrawer_name">Drawer</string>
     <string name="mDrawer_desc">All modules below this will be hidden in a drawer. The modules will still work, but will be hidden until you open the drawer. Here you can place modules you rarely use, to avoid clutter.</string>

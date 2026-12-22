@@ -249,7 +249,6 @@
     <string name="txt_tutorial3">URLを開くときに取得できるよう、このアプリを既定のウェブブラウザに設定します。\n（URLを「共有」機能で転送する場合は不要です。）</string>
     <string name="txt_tutorial4">モジュールは、このアプリがURLを操作するための仕組みです。\n各モジュールには、それぞれ特定の機能があります。通常は、URLに関する情報を表示したり、URLを変更できるようにしたりします。\n各モジュールの説明を読み、必要に応じて設定してください。\n\n重要: すべての操作は、既定では手動で行われます。明示的に許可しない限り、このアプリが何かを変更したり、インターネットに接続したりすることはありません。ただし、必要に応じて一部の操作を自動適用できます。\n\nメイン画面からモジュール一覧を開くか、下のボタンをタップしてください。</string>
     <string name="txt_tutorial5">以上です。役立つかもしれないヒントをいくつか紹介します。\n\nアプリによっては、URLを開く方法または共有する方法のどちらか一方しか用意されていない場合があります。その場合は、このアプリを使って解決できます。また、共有ボタンを長押しすると、URLをクリップボードにコピーできます。\n\nURLの中には、別のURLへリダイレクトすることだけを目的としたものがあります。最終的なURLをアプリで開ける場合は、ブラウザで開く手間を省けます。\n\nこのアプリがお役に立てば幸いです。機能の提案、不具合の報告、変更の提案も歓迎します。関連リンクはすべて、情報画面で確認できます。</string>
-    <string name="dismiss">閉じる</string>
     <string name="noLinks">リンクが検出されませんでした</string>
     <string name="small">小</string>
     <string name="normal">標準</string>
@@ -337,7 +336,6 @@
     <string name="mWebhook_url_hint">Webhook URL</string>
     <string name="mWebhook_body_hint">Webhook本文</string>
     <string name="mWebhook_send">Webhookに送信</string>
-    <string name="mWebhook_auto_send">Webhookに送信</string>
     <string name="mWebhook_missing_config">Webhook URLまたは本文がありません</string>
     <string name="mWebhook_sending">Webhookに送信中…</string>
     <string name="mWebhook_success">Webhookに送信しました</string>
@@ -385,6 +383,5 @@
     <string name="mRedir_add">ルールを追加</string>
     <string name="mRedir_from">置換元ホスト</string>
     <string name="mRedir_to">置換先ホスト</string>
-    <string name="mRedir_auto">自動</string>
     <string name="mDrawer_toggleDesc">ドロワー内のモジュールの表示/非表示を切り替える</string>
 </resources>

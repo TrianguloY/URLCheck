@@ -90,7 +90,6 @@
     <string name="deviceDefault">Як на прыладзе</string>
     <string name="next">Далей</string>
     <string name="back">Назад</string>
-    <string name="dismiss">Схаваць</string>
     <string name="noLinks">Спасылак не знойдзена</string>
     <string name="small">Маленькі</string>
     <string name="normal">Нармальны</string>
@@ -300,7 +299,6 @@
     <string name="mWebhook_url_hint">URL-адрас вэбхуку</string>
     <string name="mWebhook_body_hint">Змест вэбхуку</string>
     <string name="mWebhook_send">Адправіць на вэбхук</string>
-    <string name="mWebhook_auto_send">Адпраўляць на вэбхук</string>
     <string name="mWebhook_missing_config">Адсутнічае спасылка або змест вэбхуку</string>
     <string name="mWebhook_sending">Адпраўка на вэбхук…</string>
     <string name="mWebhook_success">Адпраўлена на вэбхук</string>
@@ -334,5 +332,4 @@
     <string name="mRedir_add">Дадаць правіла</string>
     <string name="mRedir_from">Змяніць хост</string>
     <string name="mRedir_to">На хост</string>
-    <string name="mRedir_auto">Аўта</string>
 </resources>

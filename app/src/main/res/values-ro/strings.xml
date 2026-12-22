@@ -143,7 +143,6 @@ Sperăm că vei găsi aplicația utilă! Și nu ezita să sugerezi funcții, să
     <string name="deviceDefault">Implicită dispozitiv</string>
     <string name="next">Următorul</string>
     <string name="back">Înapoi</string>
-    <string name="dismiss">Închide</string>
     <string name="noLinks">Niciun link detectat</string>
     <string name="small">Mic</string>
     <string name="normal">Normal</string>
@@ -437,7 +436,6 @@ Aceasta este o versiune avansată a modulului 'Eliminare interogări'."</string>
     <string name="mWebhook_url_hint">URL Webhook</string>
     <string name="mWebhook_body_hint">Corp Webhook</string>
     <string name="mWebhook_send">Trimite la Webhook</string>
-    <string name="mWebhook_auto_send">Trimite la webhook</string>
     <string name="mWebhook_missing_config">Lipsește url-ul sau corpul webhook</string>
     <string name="mWebhook_sending">Se trimite la webhook…</string>
     <string name="mWebhook_success">Trimis cu succes la webhook</string>

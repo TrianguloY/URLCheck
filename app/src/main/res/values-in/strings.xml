@@ -243,7 +243,6 @@
     <string name="mClear_blocked">- DIBLOKIR!</string>
     <string name="mClear_hashError">Tidak dapat mengambil hash, pastikan URL-nya valid dan Anda memiliki koneksi aktif</string>
     <string name="mClear_lastCheck">Pengecekan terakhir:</string>
-    <string name="dismiss">Abaikan</string>
     <string name="mChg_updated">Aplikasi telah diperbarui.</string>
     <string name="mChg_current">Versi saat ini: %s</string>
     <string name="mChg_view">Lihat perubahan</string>
@@ -338,7 +337,6 @@
     <string name="mWebhook_url_hint">URL Webhook</string>
     <string name="mWebhook_body_hint">Body webhook</string>
     <string name="mWebhook_send">Kirim ke Webhook</string>
-    <string name="mWebhook_auto_send">Kirim ke webhook</string>
     <string name="mWebhook_missing_config">URL atau body webhook tidak ada</string>
     <string name="mWebhook_sending">Mengirim ke webhook…</string>
     <string name="mWebhook_success">Berhasil mengirim ke webhook</string>
@@ -367,5 +365,4 @@
     <string name="mRedir_add">Tambahkan aturan</string>
     <string name="mRedir_from">Host asal</string>
     <string name="mRedir_to">Host tujuan</string>
-    <string name="mRedir_auto">Otomatis</string>
 </resources>

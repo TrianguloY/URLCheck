@@ -96,7 +96,6 @@
     <string name="canceled">ரத்து செய்யப்பட்டது</string>
     <string name="deviceDefault">சாதன இயல்புநிலை</string>
     <string name="next">அடுத்தது</string>
-    <string name="dismiss">தள்ளுபடி</string>
     <string name="noLinks">இணைப்புகள் எதுவும் கண்டறியப்படவில்லை</string>
     <string name="small">சிறிய</string>
     <string name="normal">சாதாரண</string>
@@ -286,7 +285,6 @@
     <string name="mWebhook_url_hint">வெப்ஊக் முகவரி</string>
     <string name="mWebhook_body_hint">வெப்ஊக் உடல்</string>
     <string name="mWebhook_send">வெப்ஊக்கிற்கு அனுப்புங்கள்</string>
-    <string name="mWebhook_auto_send">வெப்ஊக்கிற்கு அனுப்புங்கள்</string>
     <string name="mWebhook_missing_config">வெப்ஊக் முகவரி அல்லது உடலை காணவில்லை</string>
     <string name="mWebhook_sending">வெப்ஊக்கிற்கு அனுப்புகிறது…</string>
     <string name="mWebhook_success">வெப்ஊக்கிற்கு வெற்றிகரமாக அனுப்பப்பட்டது</string>
