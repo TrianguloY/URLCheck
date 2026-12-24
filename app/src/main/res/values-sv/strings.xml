@@ -350,4 +350,5 @@
     <string name="mParts_paths">Sökvägar</string>
     <string name="mParts_parameters">Parametrar</string>
     <string name="mParts_fragment">Fragment</string>
+    <string name="mVT_checking">Kontrollerar…</string>
 </resources>

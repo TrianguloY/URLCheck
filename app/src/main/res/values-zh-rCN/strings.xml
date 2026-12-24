@@ -142,7 +142,7 @@
     <string name="mVT_scan">扫描</string>
     <string name="mVT_cancel">取消</string>
     <string name="mVT_scanning">扫描中…</string>
-    <string name="mVT_goodUrl">截至 %2$s，%1$d 个检测引擎均未检测到该 URL。</string>
+    <string name="mVT_goodUrl">截至 %2$s，%1$d 个检测引擎均未检测出该 URL 有问题。</string>
     <string name="mVT_warningUrl">警告：截至 %3$s，%1$d/%2$d 个检测引擎检测到了该 URL。</string>
     <string name="mVT_badUrl">请注意！截至 %3$s，%1$d/%2$d 个检测引擎检测到了该 URL。</string>
     <string name="mVT_error">无法从 VirusTotal 获取有效响应。请确认 API 密钥有效且设备已连接互联网，或稍后重试。</string>
@@ -228,12 +228,12 @@
     <string name="mUnshort_checking">检查中…</string>
     <string name="mUnshort_error">服务器错误：%s</string>
     <string name="mUnshort_internal">内部错误 (%s)</string>
-    <string name="mUnshort_notFound">未找到解析后的 URL</string>
+    <string name="mUnshort_notFound">未找到还原后的 URL</string>
     <string name="mUnshort_pending">待处理：%1$d/%2$d</string>
     <string name="mUnshort_ok">已解析短链接</string>
     <string name="mFlag_editFlags">编辑默认标志值</string>
     <string name="mParts_name">URI 组件编辑</string>
-    <string name="mFlag_desc">[测试版功能]这是一个高级模块，可让您在打开其他应用时编辑 Intent 标志。\n\n此模块会显示一个标志列表。点击图标即可切换相应标志是否启用。此外，还有一个溢出菜单，可隐藏列表中的标志；这只影响显示，标志仍会使用已分配的状态。\n\n每个标志的复选框旁边都有两个颜色指示器。左侧指示器显示从 Intent 接收到的值，右侧指示器显示模块自身设置的状态。红色表示标志未设置，绿色表示标志已设置。此外，偏好设置指示器也可能显示为灰色，表示该状态已设为自动。\n\n使用下方按钮，可以编辑标志的默认状态和可见性。</string>
+    <string name="mFlag_desc">[测试版功能]这是一个高级模块，可让您在打开其他应用时编辑 Intent 标记。\n此模块会显示一个标记列表。点击图标即可切换是否启用相应标记。此外，还有一个溢出菜单，可隐藏列表中的标记；这只影响显示，标记仍会使用已分配的状态。\n\n每个标记的复选框旁边都有两个颜色指示器。左侧指示器显示从 Intent 接收到的值，右侧指示器显示模块自身设置的状态。红色表示标记未设置，绿色表示标记已设置。此外，偏好设置指示器也可能显示为灰色，表示状态已设为自动。\n使用下方按钮，可以编辑标志的默认状态和可见性。</string>
     <string name="mParts_desc">此模块会解码并显示 URL 的各个组成部分：协议（scheme）、Authority（授权部分）、路径、查询参数和片段（fragment）。\n点击某个组成部分，即可将其设为新的 URL。例如，当查询参数或路径中包含经过编码的重定向 URL 时，这项功能就很有用。\n长按某个组成部分即可将其复制到剪贴板。\n你也可以点击“X”按钮移除其中的某些组成部分。\n这是“查询参数移除器”模块的进阶版本。</string>
     <string name="mUnshort_tm">Unshorten.me 免费API</string>
     <string name="mFlags_name">标志编辑器</string>
@@ -257,7 +257,7 @@
     <string name="mChg_current">当前版本：%s</string>
     <string name="mChg_view">查看更改</string>
     <string name="mDrawer_desc">下方的所有模块都会隐藏在抽屉中。这些模块仍会正常工作，但在打开抽屉前不会显示。你可以将不常用的模块放在这里，以避免界面杂乱。</string>
-    <string name="bck_data">数据：标准应用数据，例如已启用的模块、JSON 配置等。不包含敏感数据或缓存。</string>
+    <string name="bck_data">数据：标准应用程序数据，例如已启用的模块、JSON 配置等。不包含敏感数据和缓存。</string>
     <string name="bck_backup">备份</string>
     <string name="btn_backupRestore">备份 / 恢复</string>
     <string name="bck_mn_advanced">显示高级设置</string>

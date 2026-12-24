@@ -384,4 +384,5 @@
     <string name="mRedir_from">置換元ホスト</string>
     <string name="mRedir_to">置換先ホスト</string>
     <string name="mDrawer_toggleDesc">ドロワー内のモジュールの表示/非表示を切り替える</string>
+    <string name="mVT_checking">チェック中…</string>
 </resources>
