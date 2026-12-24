@@ -4,6 +4,7 @@ import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
+import android.os.Build;
 import android.view.Menu;
 import android.view.View;
 import android.widget.Button;
@@ -265,6 +266,15 @@ class OpenDialog extends AModuleDialog {
 
         // apply flags from global data (probably set by flags module, if active) or by default
         Flags.applyGlobalFlags(intent, this);
+        // Strip caller-inherited flags/metadata that can break launching a browser on Android 11+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            intent.removeFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            intent.removeFlags(Intent.FLAG_ACTIVITY_REQUIRE_NON_BROWSER | Intent.FLAG_ACTIVITY_REQUIRE_DEFAULT);
+        }
+        intent.setSelector(null);
+        intent.setClipData(null);
 
         // rejection detector: mark as open
         if (component != null) rejectionDetector.markAsOpen(getUrl(), component);
