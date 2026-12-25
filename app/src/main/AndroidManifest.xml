@@ -30,6 +30,23 @@
             android:name=".activities.AutomationActivity"
             android:configChanges="orientation|screenSize" />
         <activity
+            android:name=".activities.AutomationImportActivity"
+            android:configChanges="orientation|screenSize"
+            android:exported="true"
+            android:theme="@android:style/Theme.DeviceDefault.Dialog">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:host="automation"
+                    android:path="/import"
+                    android:scheme="urlcheck" />
+            </intent-filter>
+        </activity>
+        <activity
             android:name=".activities.ModulesActivity"
             android:configChanges="orientation|screenSize" />
         <activity

@@ -501,4 +501,14 @@ This is an advanced version of the 'Queries Remover' module."</string>
     <string name="mChg_current">Current version: %s</string>
     <string name="mChg_view">View changes</string>
 
+    <!--
+        External automation import
+    -->
+    <string name="auto_import">Import</string>
+    <string name="auto_import_title">Import automation</string>
+    <string name="auto_import_message">Import the automation rule "%s"?</string>
+    <string name="auto_import_replace">Replace the existing automation rule "%s"?</string>
+    <string name="auto_import_success">Automation imported</string>
+    <string name="auto_import_error">Unable to import automation</string>
+    <string name="auto_import_invalid">Invalid automation import link</string>
 </resources>
