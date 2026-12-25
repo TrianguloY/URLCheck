@@ -1,0 +1,5 @@
+V 3.0
+- Nytt: automatisering (röstvinnare)
+- Ändring: redigeringsläget för textinmatning är nu ett popupfönster
+- Rättning: URI-tolkaren bör inte längre avkoda två gånger
+- Förbättra: uppdaterade ikoner på huvudskärmen

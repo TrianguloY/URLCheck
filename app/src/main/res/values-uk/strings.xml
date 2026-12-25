@@ -172,7 +172,6 @@
     <string name="next">Далі</string>
     <string name="back">Назад</string>
     <string name="deviceDefault">Пристрій за замовчуванням</string>
-    <string name="dismiss">Відхилити</string>
     <string name="mPttrn_fix">Застосувати</string>
     <string name="mOpen_closeOpen">Закрити діалогове вікно після відкриття</string>
     <string name="small">Маленький</string>
@@ -295,7 +294,6 @@
     <string name="mUnshort_ok">Нескорочений</string>
     <string name="mWebhook_name">Вебхук</string>
     <string name="mWebhook_send">Надіслати до Webhook</string>
-    <string name="mWebhook_auto_send">Надіслати на вебхук</string>
     <string name="mWebhook_sending">Надсилання на вебхук…</string>
     <string name="mWebhook_success">Успішно надіслано на вебхук</string>
     <string name="mWebhook_test">Перевірте вебхук</string>

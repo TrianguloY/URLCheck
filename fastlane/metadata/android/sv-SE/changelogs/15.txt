@@ -1,0 +1,8 @@
+V 2.6
+- Färger!
+- Förbättrade modulen för borttagning av frågeparametrar
+- Förbättrade mönsterkontrollmodulen
+- Ny modul: logg
+- Ny turkisk översättning. Tack till Metezd!
+- Ny hebreisk översättning. Tack till Nhman Mazuz!
+- Mindre justeringar och rättningar

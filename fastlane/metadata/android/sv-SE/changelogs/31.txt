@@ -1,0 +1,4 @@
+V 2.14
+- Nytt: vy för säkerhetskopiering och återställning
+- Tog bort stöd för Android 4.3 och äldre
+- Uppdaterade interna versioner

@@ -1,0 +1,10 @@
+V 2.8
+- Bytte namn från ”Url Checker” till ”URLCheck”
+- Ny japansk översättning. Tack till 404potato!
+- Nya exempel och förbättringar för mönsterkontrollen
+- Ny inställning för att sortera appar per domän
+- Ny inställning för att stänga efter delning
+- Ny inställning för att dölja källappen (referent)
+- Tillåt att alla moduler inaktiveras
+- Förbättrade informationsvyn
+- Förbättrade interna verktyg

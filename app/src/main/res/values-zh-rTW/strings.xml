@@ -108,7 +108,6 @@
     <string name="defaultOff">預設為停用</string>
     <string name="mClear_auto">自動套用</string>
     <string name="alwaysOff">一律停用</string>
-    <string name="dismiss">關閉</string>
     <string name="invalid">無效</string>
     <string name="mChg_updated">本應用程式已更新。</string>
     <string name="mHosts_buildInit">正在初始化</string>
@@ -289,7 +288,6 @@
     <string name="mWebhook_url_hint">Webhook URL</string>
     <string name="mWebhook_body_hint">Webhook body</string>
     <string name="mWebhook_send">傳送至 Webhook</string>
-    <string name="mWebhook_auto_send">傳送至 Webhook</string>
     <string name="mWebhook_missing_config">Webhook URL 與 Webhook body 為必填</string>
     <string name="mWebhook_sending">正在傳送至 Webhook…</string>
     <string name="mWebhook_success">已成功傳送至 Webhook</string>
@@ -328,5 +326,5 @@
     <string name="mInput_monospace">套用等寬字型（有助於分辨外觀相似的字元）。</string>
     <string name="visual_editor">視覺化編輯器</string>
     <string name="mRedir_add">新增規則</string>
-    <string name="mRedir_auto">自動</string>
+    <string name="mOpen_withDesc">選擇其他應用程式</string>
 </resources>

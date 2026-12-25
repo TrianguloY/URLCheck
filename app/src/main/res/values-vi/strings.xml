@@ -166,7 +166,6 @@
     <string name="mOpen_closeOpen">Đóng hộp thoại sau khi mở</string>
     <string name="mOpen_closeShare">Đóng hộp thoại sau khi chia sẻ</string>
     <string name="mOpen_closeCopy">Đóng hộp thoại sau khi sao chép</string>
-    <string name="dismiss">Bỏ qua</string>
     <string name="back">Quay lại</string>
     <string name="json_editor">Trình chỉnh sửa nâng cao</string>
     <string name="shortcut_checkClipboard">Kiểm tra URL từ clipboard</string>

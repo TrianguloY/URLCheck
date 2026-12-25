@@ -1,5 +1,8 @@
 package com.trianguloy.urlchecker.modules.list;
 
+import static com.trianguloy.urlchecker.modules.list.VirusTotalDialog.ScanState.CHECKING;
+import static com.trianguloy.urlchecker.modules.list.VirusTotalDialog.ScanState.IDLE;
+import static com.trianguloy.urlchecker.modules.list.VirusTotalDialog.ScanState.SCANNING;
 import static com.trianguloy.urlchecker.utilities.methods.AndroidUtils.getStringWithPlaceholder;
 
 import android.app.AlertDialog;
@@ -147,7 +150,13 @@ class VirusTotalDialog extends AModuleDialog {
     private Button btn_scan;
     private TextView txt_result;
 
-    private boolean scanning = false;
+    enum ScanState {
+        IDLE,
+        CHECKING,
+        SCANNING,
+    }
+
+    private ScanState scanState = IDLE;
     private VirusTotalUtility.InternalResponse result = null;
 
     private final StringPref api_key;
@@ -179,7 +188,7 @@ class VirusTotalDialog extends AModuleDialog {
     @Override
     public void onDisplayUrl(UrlData urlData) {
         // TODO: cancel on onPrepare
-        scanning = false;
+        scanState = IDLE;
         result = null;
         updateUI();
     }
@@ -189,12 +198,12 @@ class VirusTotalDialog extends AModuleDialog {
      * Or cancels current scan
      */
     private void scanOrCancel() {
-        if (scanning) {
+        if (scanState != IDLE) {
             // already scanning? cancel
-            scanning = false;
+            scanState = IDLE;
         } else {
             // start scan
-            scanning = true;
+            scanState = CHECKING;
             new Thread(this::_scanUrl).start();
         }
         updateUI();
@@ -203,19 +212,21 @@ class VirusTotalDialog extends AModuleDialog {
     /** Manages the scanning in the background */
     private void _scanUrl() {
         VirusTotalUtility.InternalResponse response;
-        while (scanning) {
+        while (scanState != IDLE) {
             // asks for the report
             response = VirusTotalUtility.scanUrl(getUrl(), api_key.get(), getActivity());
 
             // check valid report
             if (response != null) {
                 result = response;
-                scanning = false;
+                scanState = IDLE;
                 getActivity().runOnUiThread(this::updateUI);
                 return;
             }
 
             // retry if still no report
+            scanState = SCANNING;
+            getActivity().runOnUiThread(this::updateUI);
             try {
                 Thread.sleep(RETRY_TIMEOUT);
             } catch (InterruptedException e) {
@@ -227,10 +238,10 @@ class VirusTotalDialog extends AModuleDialog {
 
     /** Updates the ui */
     private void updateUI() {
-        if (scanning) {
+        if (scanState != IDLE) {
             // scanning in progress, show cancel
             btn_scan.setText(R.string.mVT_cancel);
-            setResult(getActivity().getString(R.string.mVT_scanning), 0);
+            setResult(getActivity().getString(scanState == SCANNING ? R.string.mVT_scanning : R.string.mStatus_checking), 0);
             btn_scan.setEnabled(true);
         } else {
             // not a scanning in progress

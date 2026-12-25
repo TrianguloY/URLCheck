@@ -1,0 +1,7 @@
+V 2.10
+- Ny handledningsvy
+- Ny modul: länkuppackare
+- Nya funktioner och förbättringar i statusmodulen
+- Ny genväg och panel för att öppna länkar från Urklipp
+- Ny kinesisk översättning. Stort tack till Seviche CC!
+- Visuella rättningar

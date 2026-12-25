@@ -284,7 +284,6 @@ Ceci est le didacticiel, si vous souhaitez l'ignorer vous pouvez le faire en uti
     <string name="mPttrn_wrongSchemaHttps">Mise en majuscules du schéma HTTPS non valide.</string>
     <string name="mLog_limit">Nombre maximum d’entrées à conserver. Valeur recommandée : 100. Définir vide pour un nombre illimité</string>
     <string name="mLog_unlimited">Illimité</string>
-    <string name="dismiss">Rejeter</string>
     <string name="mChg_name">Journal des modifications</string>
     <string name="mOpen_closeCopy">Fermer la boîte de dialogue après la copie</string>
     <string name="mFlag_editFlags">Modifier les valeurs d’indicateur par défaut</string>
@@ -355,7 +354,6 @@ Ceci est le didacticiel, si vous souhaitez l'ignorer vous pouvez le faire en uti
     <string name="mWebhook_name">Webhook</string>
     <string name="mWebhook_url_hint">URL du Webhook</string>
     <string name="mWebhook_send">Envoyer au Webhook</string>
-    <string name="mWebhook_auto_send">Envoyer au webhook</string>
     <string name="mWebhook_missing_config">Url ou corps du webhook manquant</string>
     <string name="mWebhook_sending">Envoi vers le webhook…</string>
     <string name="mWebhook_error">Échec de l\'envoi au webhook</string>

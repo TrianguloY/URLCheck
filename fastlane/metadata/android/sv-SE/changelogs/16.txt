@@ -1,0 +1,10 @@
+V 2.7
+- Förbättrade sorteringen av appar i öppningsmodulen
+- Förbättrade uppdateraren för ClearURL-katalogen
+- Lade till CTabs-inställningar
+- Några förbättringar för Android 13
+- Rättade problem med modulsortering
+- Rättade att vissa länkar inte öppnades
+- Rättningar och justeringar av strängar
+- Rättningar och justeringar av utseendet
+- Flera interna förbättringar

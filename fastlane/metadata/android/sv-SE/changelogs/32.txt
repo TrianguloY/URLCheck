@@ -1,0 +1,6 @@
+V 2.15
+- Nytt: animationer (kan inaktiveras)
+- Rättning: bättre identifiering av avvisade länkar. Går även att inaktivera.
+- Rättning: anpassade flikar bör fungera i fler situationer (länkar som inte öppnas)
+- Rättning: emojier och andra ovanliga tecken i modulen URI-delar
+- Förbättring: tydligare felmeddelande när en modul inte kan aktiveras

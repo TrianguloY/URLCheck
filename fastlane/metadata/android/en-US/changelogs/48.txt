@@ -1,0 +1,12 @@
+V 3.6
+- New: Redirector module
+- New: configure the dialog position
+- New: monospace text module (can be disabled)
+- Improve: edit text menu option, custom label and can be disabled
+- Improve: trust user-installed CA certificates
+- Improve: updated default patterns
+- Fix: keep status on device rotation
+- Fix: styled shared text not detected
+- Fix: app icons incorrect size on some devices
+- Fix: right-to-left english
+- Several internal and visual fixes and improvements

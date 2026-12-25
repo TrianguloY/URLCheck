@@ -1,0 +1,5 @@
+V 3.5
+- Förbättra: tillåt token i länkuppackningsmodulen
+- Förbättra: JSON-redigeraren (fast teckenbredd och teckenstorlek)
+- Förbättra: standardmönster (Rickroll, twitter, eddrit, farside)
+- Internt: rättningar och uppdateringar av översättningar

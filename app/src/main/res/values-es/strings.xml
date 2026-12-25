@@ -85,13 +85,7 @@ Este es el tutorial, si quieres saltarlo puedes hacerlo con el botón de debajo.
 \nImportante: Todas las acciones son manuales por defecto. La aplicación no modificará nada ni se conectará a Internet a menos que usted lo permita específicamente, pero algunas acciones pueden aplicarse automáticamente si lo desea.
 \n
 \nAbre la lista de módulos desde la pantalla principal, o pulsando el botón de abajo.</string>
-    <string name="txt_tutorial5">"Eso es todo. Aquí tienes algunos consejos que pueden ser útiles:
-
-Cuando una app no te da una forma de abrir o compartir un enlace, pero sí te una forma para hacer la otra puedes solventar este problema usando esta aplicación. También puedes copiar el enlace al portapapeles al mantener el botón de compartir.
-
-Hay algunos enlaces cuyo único propósito es redirigirte a otro enlace. Si el enlace final puede ser abierto en una aplicación, entonces puedes evitar abrirlo en un navegador.
-
-¡Esperamos que la aplicación te resulte útil! No dudes en sugerir funcionalidades, reportar errores o proponer cambios. Puedes encontrar los todos los enlaces importantes en la pantalla 'Acerca de'."</string>
+    <string name="txt_tutorial5">Eso es todo. Aquí tienes algunos consejos que pueden ser útiles:\n\nCuando una app no te da una forma de abrir o compartir un enlace, pero sí te da una forma para hacer la otra, puedes solventar este problema usando esta aplicación. También puedes copiar el enlace al portapapeles al mantener el botón de compartir.\n\nHay algunos enlaces cuyo único propósito es redirigirte a otro enlace. Si el enlace final puede ser abierto en una aplicación, entonces puedes evitar abrirlo en un navegador.\n\n¡Esperamos que la aplicación te resulte útil! No dudes en sugerir funcionalidades, reportar errores o proponer cambios. Puedes encontrar los todos los enlaces importantes en la pantalla \'Acerca de\'.</string>
     <string name="btn_tutorialSkip">Saltar tutorial</string>
     <string name="btn_tutorialEnd">Terminar tutorial</string>
     <string name="toast_noApp">No se puede abrir la aplicación</string>
@@ -152,7 +146,7 @@ Hay algunos enlaces cuyo único propósito es redirigirte a otro enlace. Si el e
     <string name="auto_unshort">Ejecutará el proceso de desacortar enlace. Equivalente a pulsar el botón de \'desacortar\'.</string>
     <string name="auto_scan">Escaneará el enlace. Equivalente a pulsar el botón \'escanear\'.</string>
     <string name="auto_drawer">"Abrirá el cajón. Equivalente a pulsar el boton del cajón cuando está cerrado."</string>
-    <string name="auto_toast">Muestra un mensaje temporal con un texto fijo. El texo se provee como un \'args\' llamado \'text\'.</string>
+    <string name="auto_toast">Muestra un mensaje temporal con un texto fijo. El texto se provee como un \'args\' llamado \'text\'.</string>
     <!--
         modules
     -->
@@ -396,7 +390,6 @@ Hay algunos enlaces cuyo único propósito es redirigirte a otro enlace. Si el e
     <string name="mPttrn_wrongSchemaHttp">Mayúsculas no válidas en el http.</string>
     <string name="mChg_name">Registro de cambios</string>
     <string name="mChg_desc">Avisará cuando se actualice la aplicación.</string>
-    <string name="dismiss">Descartar</string>
     <string name="mChg_updated">La aplicación se ha actualizado.</string>
     <string name="mChg_current">Versión actual: %s</string>
     <string name="mChg_view">Ver los cambios</string>
@@ -432,7 +425,6 @@ Hay algunos enlaces cuyo único propósito es redirigirte a otro enlace. Si el e
     <string name="auto_rule_toast">Ejemplo \'toast\'</string>
     <string name="auto_clear">Limpiará la URL. Equivale a presionar el botón \"Borrar\". Tenga en cuenta que el módulo en sí contiene una configuración automática que también borrará todas las URL de manera más eficiente y debería ser la preferida.</string>
     <string name="mWebhook_name">Webhook</string>
-    <string name="mWebhook_auto_send">Enviar a webhook</string>
     <string name="auto_close">Cerrará la aplicación sin hacer nada más.</string>
     <string name="mWebhook_url_hint">Url del webhook</string>
     <string name="mWebhook_body_hint">Cuerpo webhook</string>
@@ -444,4 +436,31 @@ Hay algunos enlaces cuyo único propósito es redirigirte a otro enlace. Si el e
     <string name="mWebhook_test">Probar webhook</string>
     <string name="mWebhook_desc">Este módulo envía URLs a un punto final webhook configurado. Cada URL es enviada con una marca de tiempo, permitiéndole recolectar y procesar URLs en su propio servidor.\n¡Gracias a anoop-b por la idea y la implementación base!\n\nConfigura la URL y el cuerpo de tu webhook para empezar a enviar URLs.\nPara el cuerpo, puedes usar los marcadores de posición $URL$, $TIMESTAMP$ y $REFERRER$.</string>
     <string name="mWebhook_sending">Enviando a webhook…</string>
+    <string name="mOpen_withDesc">Elige otra aplicación</string>
+    <string name="mHist_first">Primera URL</string>
+    <string name="mHist_back">URL anterior</string>
+    <string name="mHist_list">Mostrar todas las URLs</string>
+    <string name="mHist_forward">Siguiente URL</string>
+    <string name="mHist_last">Última URL</string>
+    <string name="mFlag_stateDesc">Alternar el estado de las marcas</string>
+    <string name="mFlag_showDesc">Mostrar/ocultar marca</string>
+    <string name="mFlag_all">Todas las marcas</string>
+    <string name="mParts_domain">Dominio</string>
+    <string name="mParts_scheme">esquema</string>
+    <string name="mParts_userInfo">información de usuario</string>
+    <string name="mParts_host">servidor</string>
+    <string name="mParts_port">puerto</string>
+    <string name="mParts_paths">Rutas</string>
+    <string name="mParts_parameters">Parámetros</string>
+    <string name="mParts_fragment">Fragmento</string>
+    <string name="mRedir_name">Redirector</string>
+    <string name="mRedir_desc">Versión simplificada del módulo verificador de patrones, implementación inicial e idea de coderj001.\nRedirige URLs reemplazando el dominio.</string>
+    <string name="visual_editor">Editor visual</string>
+    <string name="mRedir_editor">Para cada regla, cuando el servidor de la URL coincide exactamente con el campo \"from\", un botón aparece para reemplazarlo por el servidor \"to\". Activa \"Auto\" para aplicar la redirección automáticamente.</string>
+    <string name="mRedir_apply">Redirigir</string>
+    <string name="mRedir_add">Añadir regla</string>
+    <string name="mRedir_from">Del servidor</string>
+    <string name="mRedir_to">Al servidor</string>
+    <string name="mDrawer_toggleDesc">Mostrar/ocultar los módulos del cajón</string>
+    <string name="mRedir_json">Configuración json de redirecciones. Formato: Lista de objetos donde la clave es la etiqueta de la regla y el valor tiene las siguientes propiedades:\n- \'from\': string: dominio completo para comprobar, no regex (si se deja vacío la regla se ignorará)\n- \'to\': string: dominio completo por el que se reemplazará (si se deja vacío la regla se ignorará)\n- \'auto\': boolean: si \'true\' será aplicado automáticamente (falso por defecto)</string>
 </resources>

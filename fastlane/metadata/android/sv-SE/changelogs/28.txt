@@ -1,0 +1,6 @@
+V 2.13
+- Ny modul: låda. Dölj moduler under en knapp som kan växlas.
+- Ny modul: ändringslogg. Meddelar när appen uppdateras.
+- Förbättring: begränsa antalet loggposter.
+- Förbättring: lägg till statusen ”dold” för Ctabs och privata knappar där den saknades.
+- Förbättring: försök öppna fler giltiga webbadresser.

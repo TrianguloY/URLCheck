@@ -85,7 +85,6 @@
     <string name="deviceDefault">الافتراضي للجهاز</string>
     <string name="next">التالي</string>
     <string name="back">السابق</string>
-    <string name="dismiss">تجاهل</string>
     <string name="json_editor">محرر متقدم</string>
     <string name="shortcut_checkClipboard">التحقق من عناوين الويب URLs الموجودة في الحافظة</string>
     <string name="mPttrn_name">فحص النمط</string>
@@ -356,7 +355,6 @@
     <string name="mWebhook_name">Webhook</string>
     <string name="mUnshort_token">توكن</string>
     <string name="mWebhook_body_hint">محتوى Webhook</string>
-    <string name="mWebhook_auto_send">إرسال إلى Webhook</string>
     <string name="mWebhook_url_hint">رابط Webhook</string>
     <string name="mWebhook_templates">القوالب</string>
     <string name="mRedir_apply">إعادة توجيه</string>
@@ -365,7 +363,6 @@
     <string name="mWebhook_test">اختبار Webhook</string>
     <string name="mRedir_add">إضافة قاعدة</string>
     <string name="mRedir_to">إلى المضيف</string>
-    <string name="mRedir_auto">آلي</string>
     <string name="mVt_finalUrl">الرابط النهائي:</string>
     <string name="mVt_reputation">السمعة:</string>
     <string name="mVt_votes">التصويتات:</string>

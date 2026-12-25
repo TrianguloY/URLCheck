@@ -16,7 +16,6 @@
     <string name="canceled">رد شد</string>
     <string name="deviceDefault">پیش‌فرض دستگاه</string>
     <string name="back">بازگشت</string>
-    <string name="dismiss">رد کردن</string>
     <string name="noLinks">هیچ پیوندی شناسایی نشد</string>
     <string name="small">کوچک</string>
     <string name="normal">معمولی</string>
@@ -271,7 +270,6 @@
     <string name="mParts_name">بخش‌های URI</string>
     <string name="mParts_copy">بخش در بریده‌دان رونویسی شد</string>
     <string name="mWebhook_url_hint">URL وب‌هوک</string>
-    <string name="mWebhook_auto_send">فرستادن به وب‌هوک</string>
     <string name="mWebhook_missing_config">URL یا بدنه وب‌هوک گم شده</string>
     <string name="mWebhook_test">آزمایش وب‌هوک</string>
     <string name="mDrawer_desc">همه ماژول‌های زیر این در یک کشو پنهان می‌شوند. ماژول‌ها همچنان کار می‌کنند، اما تا زمانی که کشو را باز نکنید، پنهان می‌مانند. اینجا می‌توانید ماژول‌هایی که به‌ندرت استفاده می‌کنید قرار دهید تا از شلوغی جلوگیری شود.</string>
