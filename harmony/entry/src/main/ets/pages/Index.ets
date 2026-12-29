@@ -30,7 +30,7 @@ struct Index {
     const url: string = this.pendingShare;
     this.pendingShare = '';
     if (url.length > 0 && url !== UNSUPPORTED_SHARE) {
-      this.edit(url, 'Shared link loaded. Nothing was opened.');
+      this.edit(url, 'Shared text loaded for editing. Nothing was opened.');
     }
   }
 
@@ -70,7 +70,7 @@ struct Index {
   private applyCleanup(): void {
     const original: string = this.value;
     const preview: UrlInspection = inspectUrl(original);
-    if (preview.removedCount > 0 && inspectUrl(preview.cleanUrl).canOpen) {
+    if (preview.removedCount > 0 && inspectUrl(preview.cleanUrl).passesFormatCheck) {
       this.edit(preview.cleanUrl, 'Removed ' + preview.removedCount + ' known tracking parameter(s).');
       this.undoValue = original;
     }
@@ -80,7 +80,7 @@ struct Index {
     const check: UrlInspection = inspectUrl(url);
     const origin: string = this.checkedBrowserOrigin(url, check);
     if (!origin) {
-      this.status = 'Only a validated HTTP or HTTPS link can be opened.';
+      this.status = 'This link did not pass the HTTP(S) format and system parser checks.';
       return;
     }
     this.getUIContext().showAlertDialog({
@@ -93,7 +93,7 @@ struct Index {
   }
 
   private checkedBrowserOrigin(raw: string, check: UrlInspection): string {
-    if (!check.canOpen) {
+    if (!check.passesFormatCheck) {
       return '';
     }
     const origin: string = check.scheme + '://' + check.host + (check.port ? ':' + check.port : '');
@@ -113,7 +113,7 @@ struct Index {
   private async openInBrowser(url: string): Promise<void> {
     // This method is reached only by the confirmation button. Recheck the exact snapshot.
     if (!this.checkedBrowserOrigin(url, inspectUrl(url))) {
-      this.status = 'The URL did not pass validation. It was not sent.';
+      this.status = 'The URL did not pass the opening checks. It was not sent.';
       return;
     }
     const context: common.UIAbilityContext | undefined =
@@ -147,11 +147,12 @@ struct Index {
     if (this.pendingShare.length > 0) {
       Column({ space: 8 }) {
         if (this.pendingShare === UNSUPPORTED_SHARE) {
-          Text('Share not loaded. Send one valid HTTP(S) link; files and mixed text are not read.')
+          Text('Share not loaded. Send one HTTP(S) link in a supported format; files and extra text are not read.')
             .fontSize(16)
           Button('Dismiss').constraintSize({ minHeight: 48 }).onClick(() => { this.pendingShare = ''; })
         } else {
-          Text('A shared link is ready. Importing it replaces the editor but does not open the link.')
+          Text('Shared text matches the supported link format. Importing it replaces the editor ' +
+            'without opening or verifying the address.')
             .fontSize(16)
           Flex({ wrap: FlexWrap.Wrap }) {
             Button('Import shared link').constraintSize({ minHeight: 48 }).margin({ right: 8, bottom: 8 })
@@ -219,7 +220,7 @@ struct Index {
           Button('Clear').enabled(this.value.length > 0).accessibilityText('Clear editor text')
             .constraintSize({ minHeight: 48 }).margin({ right: 8, bottom: 8 })
             .onClick(() => { this.edit('', 'Editor cleared.'); })
-          Button('Open in browser').enabled(this.result.canOpen).constraintSize({ minHeight: 48 })
+          Button('Open in browser').enabled(this.result.passesFormatCheck).constraintSize({ minHeight: 48 })
             .margin({ bottom: 8 })
             .onClick(() => { this.requestOpen(this.value); })
         }

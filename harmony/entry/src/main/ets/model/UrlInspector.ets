@@ -11,7 +11,7 @@ export class UrlInspection {
   fragment: string = '';
   hasQuery: boolean = false;
   hasFragment: boolean = false;
-  canOpen: boolean = false;
+  passesFormatCheck: boolean = false;
   warnings: string[] = [];
   cleanUrl: string = '';
   removedCount: number = 0;
@@ -106,7 +106,8 @@ function checkAuthority(authority: string, result: UrlInspection): string {
       result.warnings.push('The host is an IP address, not a domain name. Verify the destination.');
     }
     if (labels.some((label: string): boolean => label.startsWith('xn--'))) {
-      result.warnings.push('The host uses Punycode. Its characters may look like those of another domain.');
+      result.warnings.push('The host contains a Punycode-style label. Its encoding is not checked, ' +
+        'and the name may resemble another domain.');
     }
     if (labels.length === 1 || name.endsWith('.local') || name.endsWith('.localhost')) {
       result.warnings.push('This hostname may identify a local service. Verify the destination.');
@@ -182,7 +183,7 @@ function previewCleanup(raw: string, queryAt: number, fragmentAt: number, result
   result.cleanupNote = 'Preview: ' + removed + ' known tracking parameter(s) can be removed.';
 }
 
-/** Conservative, offline validation. The input is never fixed or normalized for the caller. */
+/** Offline HTTP(S) format screening, not IDNA validation or a reachability check. Never normalizes the input. */
 export function inspectUrl(raw: string): UrlInspection {
   const result: UrlInspection = new UrlInspection();
   result.cleanUrl = raw;
@@ -231,16 +232,16 @@ export function inspectUrl(raw: string): UrlInspection {
   if (issue.length > 0) {
     return denied(result, issue);
   }
-  result.canOpen = true;
+  result.passesFormatCheck = true;
   previewCleanup(raw, queryAt, fragmentAt, result);
   return result;
 }
 
-/** Accept a single valid shared URL, not a URL guessed from prose or a file URI. */
+/** Screen one shared HTTP(S) candidate for editing; this does not authorize opening it. */
 export function sharedUrl(text: string): string {
   if (text.length > MAX_URL_LENGTH) {
     return '';
   }
   const candidate: string = text.replace(/^[\t\r\n ]+|[\t\r\n ]+$/g, '');
-  return inspectUrl(candidate).canOpen ? candidate : '';
+  return inspectUrl(candidate).passesFormatCheck ? candidate : '';
 }
