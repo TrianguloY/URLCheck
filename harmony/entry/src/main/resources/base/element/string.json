@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Offline URL inspection and editing"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Inspect and edit a URL before opening it"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "URLCheck (Unofficial)"
+    }
+  ]
+}
