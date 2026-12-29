@@ -119,6 +119,7 @@ test('checks the exact size limit', () => {
   const atLimit = prefix + 'a'.repeat(MAX_URL_LENGTH - prefix.length);
   assert.equal(inspectUrl(atLimit).canOpen, true);
   assert.equal(inspectUrl(atLimit + 'a').canOpen, false);
+  assert.equal(sharedUrl(atLimit), atLimit);
   assert.equal(sharedUrl(atLimit + 'a'), '');
 });
 
@@ -127,5 +128,18 @@ test('share import accepts a single link but never extracts one from prose or re
   for (const text of ['see https://example.org', 'https://example.org\nhttps://another.example',
     'file:///data/shared/url.txt', 'javascript:alert(0)', 'https://example.org\u00a0end']) {
     assert.equal(sharedUrl(text), '');
+  }
+});
+
+test('share import preserves a valid URL without normalizing or applying cleanup', () => {
+  const raw = 'HTTPS://EXAMPLE.org:08443/a%2fb?utm_source=share&x=A%2bB#f';
+  assert.equal(sharedUrl('\r\n' + raw + ' '), raw);
+});
+
+test('share import rejects incomplete or invalid HTTP(S) text before showing the import prompt', () => {
+  for (const raw of ['https://', 'http://?x=1', 'https:///path', 'https://example.org:0',
+    'https://example.org:65536', 'https://user@example.org', 'https://example.org/%xx',
+    'https://[::1', 'https://example.org\\@elsewhere.example']) {
+    assert.equal(sharedUrl(raw), '', raw);
   }
 });

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: CC-BY-4.0
 
-import { common } from '@kit.AbilityKit';
+import { common, Want } from '@kit.AbilityKit';
 import { url as platformUrl } from '@kit.ArkTS';
 import { pasteboard } from '@kit.BasicServicesKit';
 import { SHARE_KEY, UNSUPPORTED_SHARE } from '../model/ShareRequest';
@@ -78,50 +78,60 @@ struct Index {
 
   private requestOpen(url: string): void {
     const check: UrlInspection = inspectUrl(url);
-    if (!this.canHandOff(url, check)) {
+    const origin: string = this.checkedBrowserOrigin(url, check);
+    if (!origin) {
       this.status = 'Only a validated HTTP or HTTPS link can be opened.';
       return;
     }
-    const origin: string = check.scheme + '://' + check.host + (check.port ? ':' + check.port : '');
     this.getUIContext().showAlertDialog({
-      title: 'Open outside URLCheck?',
-      message: 'Hand this link to the system’s web-link handler?\n\n' + origin,
+      title: 'Open in the default browser?',
+      message: 'Destination: ' + origin +
+        '\n\nThis sends the entire URL, including any query and fragment, to the device’s default browser.',
       primaryButton: { value: 'Cancel', action: () => {} },
-      secondaryButton: { value: 'Open link', action: () => { this.openExternal(url); } }
+      secondaryButton: { value: 'Open in browser', action: () => { this.openInBrowser(url); } }
     });
   }
 
-  private canHandOff(raw: string, check: UrlInspection): boolean {
+  private checkedBrowserOrigin(raw: string, check: UrlInspection): string {
     if (!check.canOpen) {
-      return false;
+      return '';
     }
+    const origin: string = check.scheme + '://' + check.host + (check.port ? ':' + check.port : '');
     // Ask the native parser as a second check, without handing off its normalized URL.
     try {
       const parsed: platformUrl.URL = platformUrl.URL.parseURL(raw);
-      const authority: platformUrl.URL = platformUrl.URL.parseURL('https://' + check.host);
-      return parsed.protocol.toLowerCase() === check.scheme.toLowerCase() + ':' &&
+      const authority: platformUrl.URL = platformUrl.URL.parseURL(origin);
+      const sameOrigin: boolean = parsed.protocol.toLowerCase() === check.scheme.toLowerCase() + ':' &&
         parsed.hostname.length > 0 && parsed.hostname.toLowerCase() === authority.hostname.toLowerCase() &&
-        parsed.username === '' && parsed.password === '';
+        parsed.port === authority.port && parsed.username === '' && parsed.password === '';
+      return sameOrigin ? origin : '';
     } catch (_error) {
-      return false;
+      return '';
     }
   }
 
-  private async openExternal(url: string): Promise<void> {
+  private async openInBrowser(url: string): Promise<void> {
     // This method is reached only by the confirmation button. Recheck the exact snapshot.
-    if (!this.canHandOff(url, inspectUrl(url))) {
+    if (!this.checkedBrowserOrigin(url, inspectUrl(url))) {
+      this.status = 'The URL did not pass validation. It was not sent.';
       return;
     }
     const context: common.UIAbilityContext | undefined =
       this.getUIContext().getHostContext() as common.UIAbilityContext | undefined;
     if (context === undefined) {
-      this.status = 'The system web-link handler is unavailable.';
+      this.status = 'The default browser is unavailable. You can still copy the link.';
       return;
     }
     try {
-      await context.openLink(url, { appLinkingOnly: false });
+      // HarmonyOS's documented default-browser route; no bundle or app-link fallback.
+      const want: Want = {
+        action: 'ohos.want.action.viewData',
+        entities: ['entity.system.browsable'],
+        uri: url
+      };
+      await context.startAbility(want);
     } catch (_error) {
-      this.status = 'The system could not open this link. You can still copy it.';
+      this.status = 'The system could not open the default browser. You can still copy the link.';
     }
   }
 
@@ -137,7 +147,7 @@ struct Index {
     if (this.pendingShare.length > 0) {
       Column({ space: 8 }) {
         if (this.pendingShare === UNSUPPORTED_SHARE) {
-          Text('Share not loaded. Send one HTTP(S) link as text; files and mixed text are not read.')
+          Text('Share not loaded. Send one valid HTTP(S) link; files and mixed text are not read.')
             .fontSize(16)
           Button('Dismiss').constraintSize({ minHeight: 48 }).onClick(() => { this.pendingShare = ''; })
         } else {
@@ -209,7 +219,8 @@ struct Index {
           Button('Clear').enabled(this.value.length > 0).accessibilityText('Clear editor text')
             .constraintSize({ minHeight: 48 }).margin({ right: 8, bottom: 8 })
             .onClick(() => { this.edit('', 'Editor cleared.'); })
-          Button('Open link').enabled(this.result.canOpen).constraintSize({ minHeight: 48 }).margin({ bottom: 8 })
+          Button('Open in browser').enabled(this.result.canOpen).constraintSize({ minHeight: 48 })
+            .margin({ bottom: 8 })
             .onClick(() => { this.requestOpen(this.value); })
         }
         if (this.status.length > 0) {
@@ -244,7 +255,7 @@ struct Index {
         Text('Original URLCheck Android app by TrianguloY and contributors. This independent HarmonyOS port is licensed CC BY 4.0 and has a smaller feature set.')
           .fontSize(16)
         Text(UPSTREAM).fontSize(14).wordBreak(WordBreak.BREAK_ALL)
-        Button('Open original URLCheck project').constraintSize({ minHeight: 48 })
+        Button('Open original project in browser').constraintSize({ minHeight: 48 })
           .onClick(() => { this.requestOpen(UPSTREAM); })
       }
       .width('100%')

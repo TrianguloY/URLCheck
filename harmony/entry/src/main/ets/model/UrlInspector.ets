@@ -236,11 +236,11 @@ export function inspectUrl(raw: string): UrlInspection {
   return result;
 }
 
-/** Accept a single shared URL, not a URL guessed from surrounding prose or a file URI. */
+/** Accept a single valid shared URL, not a URL guessed from prose or a file URI. */
 export function sharedUrl(text: string): string {
   if (text.length > MAX_URL_LENGTH) {
     return '';
   }
   const candidate: string = text.replace(/^[\t\r\n ]+|[\t\r\n ]+$/g, '');
-  return /^https?:\/\//i.test(candidate) && !/\s/.test(candidate) ? candidate : '';
+  return inspectUrl(candidate).canOpen ? candidate : '';
 }
